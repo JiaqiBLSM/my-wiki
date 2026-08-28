@@ -1,4 +1,5 @@
 site_name: Jiaqi Wiki
+site_url: https://JiaqiBLSM.github.io/my-wiki/
 
 theme:
   name: material
