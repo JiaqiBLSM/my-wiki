@@ -1,6 +1,6 @@
-# Embedded Linux Wiki
+# Wiki for nothing
 
-> 自用记录 Linux Kernel、BSP 以及嵌入式 Linux 开发过程中的学习、实践与问题排查。  
+> 自用记录学习与实践。  
 > 文章内容部分来源于网络。
 
 ## Linux Kernel

@@ -45,3 +45,17 @@
 [data-md-color-scheme="slate"] .md-tabs__link--active {
     color: var(--md-accent-fg-color);
 }
+
+/* ========================================
+   正文排版
+   ======================================== */
+
+/* 段落两端对齐 */
+.md-content p {
+    text-align: justify;
+}
+
+/* 列表两端对齐 */
+.md-content li {
+    text-align: justify;
+}

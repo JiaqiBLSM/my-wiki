@@ -1,9 +1,10 @@
-site_name: Embedded Linux Wiki
-site_url: https://JiaqiBLSM.github.io/my-wiki/
+site_name: Wiki for nothing
+site_url: https://jiaqiblsm.github.io/my-wiki/
 
 theme:
   name: material
   language: zh
+
   features:
     - navigation.tabs
     - navigation.sections
@@ -12,6 +13,7 @@ theme:
     - search.suggest
     - search.highlight
     - content.code.copy
+
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
@@ -32,17 +34,27 @@ theme:
 extra_css:
   - stylesheets/extra.css
 
+extra_javascript:
+  - https://unpkg.com/mermaid@11/dist/mermaid.min.js
+  - javascripts/mermaid.js
+
 markdown_extensions:
   - pymdownx.highlight
   - pymdownx.inlinehilite
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
   - pymdownx.tabbed
   - admonition
 
 nav:
   - 首页: index.md
-  
+
   - Linux Kernel:
       - 设备树: linux/basic/device-tree.md
+
   - 总线:
+      - UART: linux/bus/uart.md
       - I2C: linux/bus/i2c.md
