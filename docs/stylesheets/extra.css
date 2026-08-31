@@ -1,0 +1,47 @@
+/* ========================================
+   深色模式 Header
+   ======================================== */
+
+   [data-md-color-scheme="slate"] .md-header {
+    background-color: var(--md-default-bg-color);
+    box-shadow: none;
+}
+
+/* Header 文字 */
+[data-md-color-scheme="slate"] .md-header__title {
+    color: var(--md-default-fg-color);
+}
+
+/* Header 图标 */
+[data-md-color-scheme="slate"] .md-header .md-icon {
+    color: var(--md-default-fg-color);
+}
+
+/* 搜索框 */
+[data-md-color-scheme="slate"] .md-search__form {
+    background-color: var(--md-code-bg-color);
+}
+
+/* 搜索框文字 */
+[data-md-color-scheme="slate"] .md-search__input {
+    color: var(--md-default-fg-color);
+}
+
+/* 深色模式：顶部导航栏全部使用背景色 */
+[data-md-color-scheme="slate"] .md-header,
+[data-md-color-scheme="slate"] .md-tabs {
+    background-color: var(--md-default-bg-color);
+    box-shadow: none;
+}
+
+/* 深色模式：顶部文字 */
+[data-md-color-scheme="slate"] .md-header__title,
+[data-md-color-scheme="slate"] .md-header .md-icon,
+[data-md-color-scheme="slate"] .md-tabs__link {
+    color: var(--md-default-fg-color);
+}
+
+/* 当前选中的导航项 */
+[data-md-color-scheme="slate"] .md-tabs__link--active {
+    color: var(--md-accent-fg-color);
+}

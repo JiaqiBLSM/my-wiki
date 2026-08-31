@@ -1,4 +1,4 @@
-site_name: Jiaqi Wiki
+site_name: Embedded Linux Wiki
 site_url: https://JiaqiBLSM.github.io/my-wiki/
 
 theme:
@@ -12,6 +12,25 @@ theme:
     - search.suggest
     - search.highlight
     - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到深色模式
+
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: 切换到浅色模式
+
+extra_css:
+  - stylesheets/extra.css
 
 markdown_extensions:
   - pymdownx.highlight
@@ -22,3 +41,8 @@ markdown_extensions:
 
 nav:
   - 首页: index.md
+  
+  - Linux Kernel:
+      - 设备树: linux/basic/device-tree.md
+  - 总线:
+      - I2C: linux/bus/i2c.md
