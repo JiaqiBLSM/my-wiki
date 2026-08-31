@@ -3,8 +3,11 @@
 ## 1.1. 并行与串行
 
 - **并行**接口通过数据总线同时传输多个比特。
+  
   ![20250527225926](https://raw.githubusercontent.com/JiaqiBLSM/gallery-for-md/main/communication_bus20250527225926.png)
+
 - **串行**接口传输数据，每次一个比特。
+  
   ![20250527231812](https://raw.githubusercontent.com/JiaqiBLSM/gallery-for-md/main/communication_bus20250527231812.png)
 
 ## 1.2. 同步串行与异步串行

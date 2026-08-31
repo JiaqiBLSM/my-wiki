@@ -1,61 +1,158 @@
 /* ========================================
-   深色模式 Header
+   深色模式顶部导航
    ======================================== */
 
-   [data-md-color-scheme="slate"] .md-header {
-    background-color: var(--md-default-bg-color);
-    box-shadow: none;
-}
-
-/* Header 文字 */
-[data-md-color-scheme="slate"] .md-header__title {
-    color: var(--md-default-fg-color);
-}
-
-/* Header 图标 */
-[data-md-color-scheme="slate"] .md-header .md-icon {
-    color: var(--md-default-fg-color);
-}
-
-/* 搜索框 */
-[data-md-color-scheme="slate"] .md-search__form {
-    background-color: var(--md-code-bg-color);
-}
-
-/* 搜索框文字 */
-[data-md-color-scheme="slate"] .md-search__input {
-    color: var(--md-default-fg-color);
-}
-
-/* 深色模式：顶部导航栏全部使用背景色 */
 [data-md-color-scheme="slate"] .md-header,
 [data-md-color-scheme="slate"] .md-tabs {
     background-color: var(--md-default-bg-color);
     box-shadow: none;
 }
 
-/* 深色模式：顶部文字 */
 [data-md-color-scheme="slate"] .md-header__title,
 [data-md-color-scheme="slate"] .md-header .md-icon,
 [data-md-color-scheme="slate"] .md-tabs__link {
     color: var(--md-default-fg-color);
 }
 
-/* 当前选中的导航项 */
-[data-md-color-scheme="slate"] .md-tabs__link--active {
-    color: var(--md-accent-fg-color);
-}
 
 /* ========================================
-   正文排版
+   文档字体
+   中文：宋体
+   英文 / 数字：Times New Roman
    ======================================== */
 
-/* 段落两端对齐 */
-.md-content p {
+.md-content,
+.md-content h1,
+.md-content h2,
+.md-content h3,
+.md-content h4,
+.md-content h5,
+.md-content h6,
+.md-content p,
+.md-content li,
+.md-typeset table,
+.md-typeset blockquote,
+.md-typeset .admonition,
+.md-typeset details {
+    font-family: "Times New Roman", "SimSun", serif;
+}
+
+
+/* ========================================
+   右侧文章目录
+   中文：宋体
+   英文 / 数字：Times New Roman
+   ======================================== */
+
+.md-sidebar--secondary,
+.md-sidebar--secondary .md-nav,
+.md-sidebar--secondary .md-nav__title,
+.md-sidebar--secondary .md-nav__link {
+    font-family: "Times New Roman", "SimSun", serif;
+}
+
+
+/* ========================================
+   正文两端对齐
+   ======================================== */
+
+/*
+ * text-align: justify：
+ *   - 多行：两端对齐
+ *   - 最后一行：左对齐
+ *   - 单行：左对齐
+ */
+
+.md-content p,
+.md-content li,
+.md-typeset blockquote,
+.md-typeset table td,
+.md-typeset table th {
     text-align: justify;
 }
 
-/* 列表两端对齐 */
-.md-content li {
-    text-align: justify;
+
+/* ========================================
+   标题左对齐
+   ======================================== */
+
+.md-content h1,
+.md-content h2,
+.md-content h3,
+.md-content h4,
+.md-content h5,
+.md-content h6 {
+    text-align: left;
+}
+
+
+/* ========================================
+   代码
+   保持 Material 默认等宽字体
+   ======================================== */
+
+.md-content code,
+.md-content pre,
+.md-typeset .highlight,
+.md-typeset .highlight code {
+    font-family: var(--md-code-font-family);
+    text-align: left;
+}
+
+
+/* ========================================
+   Mermaid
+   中文：宋体
+   英文 / 数字：Times New Roman
+   ======================================== */
+
+.mermaid {
+    font-family: "Times New Roman", "SimSun", serif;
+    text-align: left;
+}
+
+
+/* ========================================
+   Material UI
+   保持默认字体
+   ======================================== */
+
+/* 顶部 Header */
+.md-header {
+    font-family: var(--md-text-font-family);
+}
+
+/* 顶部 Tabs */
+.md-tabs {
+    font-family: var(--md-text-font-family);
+}
+
+/* 左侧导航 */
+.md-sidebar--primary {
+    font-family: var(--md-text-font-family);
+}
+
+/* 搜索 */
+.md-search {
+    font-family: var(--md-text-font-family);
+}
+
+/* 按钮 */
+.md-button {
+    font-family: var(--md-text-font-family);
+}
+
+/* 页脚 */
+.md-footer {
+    font-family: var(--md-text-font-family);
+}
+
+/* 下拉选择 */
+.md-select {
+    font-family: var(--md-text-font-family);
+}
+
+/* 对话框 */
+.md-dialog {
+    font-family: var(--md-text-font-family);
 }
